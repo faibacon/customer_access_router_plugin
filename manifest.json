@@ -1,0 +1,12 @@
+{
+    "name": "Customer Router Access",
+    "slug": "customer_router_access",
+    "description": "Access and monitor customer routers via MikroTik API directly from PHPNuxBill admin panel.",
+    "version": "1.0.0",
+    "author": "FiberConnect Devs",
+    "files": [
+        "install.php",
+        "uninstall.php",
+        "router-access.php"
+    ]
+}
